@@ -1,0 +1,6 @@
+{
+  "name": "Visual Dataset Lab",
+  "description": "An interactive image annotation, dataset labeling, and model training visualization tool modeled after Roboflow, powered by Gemini for auto-labeling.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
